@@ -1,10 +1,12 @@
 using System.Collections.Generic;
+using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class GameManager : MonoBehaviour
 {
-    [Header("Configuración de Loot")]
+    [Title("Loot Configuration")]
+    [TableList]
     [SerializeField] private List<LootEntry> lootConfiguration;
 
     [Header("Input System")]
@@ -18,7 +20,11 @@ public class GameManager : MonoBehaviour
         foreach (var entry in lootConfiguration)
         {
             if (!lootDictionary.ContainsKey(entry.quality))
-                lootDictionary.Add(entry.quality, entry.items);
+            {
+                lootDictionary[entry.quality] = new List<ItemData>();
+            }
+
+            lootDictionary[entry.quality].AddRange(entry.items);
         }
 
         inputActions = new InputSystem_Actions();
@@ -51,7 +57,7 @@ public class GameManager : MonoBehaviour
         inputActions.Player.Epic.Disable();
 
         inputActions.Player.Legendary.performed -= SpawnLootLegendary;
-        inputActions.Player.Legendary.Enable();
+        inputActions.Player.Legendary.Disable();
     }
     private void SpawnLootCommon(InputAction.CallbackContext context)
     {
@@ -59,7 +65,7 @@ public class GameManager : MonoBehaviour
 
         if (randomItem != null)
         {
-            Debug.Log("Felicidades, has obtenido  una Arma Comun:" + randomItem.nombre);
+            Debug.Log("Arma Comun obtenida" + randomItem.nombre);
         }
     }
     private void SpawnLootRare(InputAction.CallbackContext context)
@@ -68,7 +74,7 @@ public class GameManager : MonoBehaviour
 
         if (randomItem != null)
         {
-            Debug.Log("Felicidades, has obtenido  una Arma Rara:" + randomItem.nombre);
+            Debug.Log(" Arma Rara obtenida" + randomItem.nombre);
         }
     }
 
@@ -78,7 +84,7 @@ public class GameManager : MonoBehaviour
 
         if (randomItem != null)
         {
-            Debug.Log("Felicidades, has obtenido  una Arma Epica:" + randomItem.nombre);
+            Debug.Log(" Arma Epica obtenida" + randomItem.nombre);
         }
     }
 
@@ -88,7 +94,7 @@ public class GameManager : MonoBehaviour
 
         if (randomItem != null)
         {
-            Debug.Log("Felicidades, has obtenido  una Arma Legendaria" + randomItem.nombre);
+            Debug.Log("Arma Legendaria obtenida" + randomItem.nombre);
         }
     }
     public ItemData GetRandomItem(ItemQuality quality)
