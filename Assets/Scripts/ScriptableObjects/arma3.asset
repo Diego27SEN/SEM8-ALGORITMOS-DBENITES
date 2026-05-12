@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma3
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: CI19
-  id: 1
-  descripcion: Buena y Barata
+  nombre: Operator
+  id: 571
+  descripcion: "Francotirador a distancia mata de un tiro a exepcion de darle en
+    el brazo y la piernas que  hace menos da\xF1o ."

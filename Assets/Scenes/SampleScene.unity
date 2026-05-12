@@ -415,23 +415,22 @@ MonoBehaviour:
   lootConfiguration:
   - quality: 0
     items:
-    - {fileID: 11400000, guid: e123bef5bec53f54d8f09d90278c7063, type: 2}
-    - {fileID: 11400000, guid: bb0dacedb50a40c49a9ba5d9d5196bcb, type: 2}
-    - {fileID: 11400000, guid: 17267275659e7b54a8bd953dde57da8b, type: 2}
+    - {fileID: 11400000, guid: 9ac0a4baae609504a9609b928080bcda, type: 2}
+    - {fileID: 11400000, guid: d365bc6c5618c1a4eaace21cbbb631e0, type: 2}
+    - {fileID: 11400000, guid: 7d70669227648db46b2906177ff65c61, type: 2}
   - quality: 1
     items:
-    - {fileID: 11400000, guid: 9ac0a4baae609504a9609b928080bcda, type: 2}
+    - {fileID: 11400000, guid: 62ba9a5c5edf9dc4db5b1cbc76ad110b, type: 2}
     - {fileID: 11400000, guid: 1769df129f100b54d9573a9cadbab632, type: 2}
-    - {fileID: 11400000, guid: 7d70669227648db46b2906177ff65c61, type: 2}
+    - {fileID: 11400000, guid: fe05ebc3cb0b8bb4995ed0ac4e5522c9, type: 2}
   - quality: 2
     items:
     - {fileID: 11400000, guid: 777cb8a0ef51acf4ca284cc9e5a21817, type: 2}
-    - {fileID: 11400000, guid: 9ac0a4baae609504a9609b928080bcda, type: 2}
-    - {fileID: 11400000, guid: fe05ebc3cb0b8bb4995ed0ac4e5522c9, type: 2}
+    - {fileID: 11400000, guid: bb0dacedb50a40c49a9ba5d9d5196bcb, type: 2}
   - quality: 3
     items:
     - {fileID: 11400000, guid: 6e3326d8422173949ab455c6dd76ef8c, type: 2}
-    - {fileID: 11400000, guid: 62ba9a5c5edf9dc4db5b1cbc76ad110b, type: 2}
+    - {fileID: 11400000, guid: 17267275659e7b54a8bd953dde57da8b, type: 2}
 --- !u!4 &816827919
 Transform:
   m_ObjectHideFlags: 0
@@ -534,5 +533,5 @@ SceneRoots:
   - {fileID: 330585546}
   - {fileID: 410087041}
   - {fileID: 832575519}
-  - {fileID: 1766287775}
   - {fileID: 816827919}
+  - {fileID: 1766287775}

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma10
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: SR25
-  id: 14
-  descripcion: "Rifle de tirador con buen da\xF1o"
+  nombre: Bulldog
+  id: 461
+  descripcion: Arma un poco mas lenta que la vandal y pocas balas , pero tiene buen
+    agarre y un precision exelente capaz de aniquilar a largas y medias distancias.

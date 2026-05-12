@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma7
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: MP7
-  id: 8
-  descripcion: Versatil tanto para corta y medias
+  nombre: Stinger
+  id: 745
+  descripcion: "Arma Ultra rapida y con buen da\xF1o , pero muy imprecisa y requiere
+    buen control "

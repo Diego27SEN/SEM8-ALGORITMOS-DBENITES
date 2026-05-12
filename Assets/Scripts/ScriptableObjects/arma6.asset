@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma6
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: M16A4
-  id: 6
-  descripcion: Lenta porser  de Rafagas
+  nombre: Odin
+  id: 152
+  descripcion: "Arma con da\xF1o reducido, pero con alto calibre super rapida y precisa
+    al usar mira, efectiva ya que las balas pueden atravesar paredes."

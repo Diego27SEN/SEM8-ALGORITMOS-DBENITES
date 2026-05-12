@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma5
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: M7
-  id: 3
-  descripcion: Craa pero Destroza Chalecos
+  nombre: Sheriff
+  id: 146
+  descripcion: "Arma de alto calibre, elimina de un tiro ala cabeza a corta distancia
+    y le dejos hace buen da\xF1o como para romper chalecos"

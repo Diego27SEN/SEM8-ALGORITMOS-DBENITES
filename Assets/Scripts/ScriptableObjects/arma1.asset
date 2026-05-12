@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma1
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: ASVAL
-  id: 15
-  descripcion: Pega Fuerte a corta distancia
+  nombre: Phantom
+  id: 980
+  descripcion: "Arma con sillenciador mas rapido que la Vandal pero hace un 5% menos
+    de da\xF1o"

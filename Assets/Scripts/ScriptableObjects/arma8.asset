@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma8
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: R93
-  id: 7
-  descripcion: Franco con buena presicion al momento de Apuntar
+  nombre: Marshal
+  id: 190
+  descripcion: "hermano menor de la Operator , menos da\xF1o pero mas velocidad a
+    distancias cortas puede matar de un tiro ala cabeza."

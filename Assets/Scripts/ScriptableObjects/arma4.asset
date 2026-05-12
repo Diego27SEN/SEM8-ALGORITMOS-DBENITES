@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma4
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: M4A1
-  id: 2
-  descripcion: Perfecto para iniciar
+  nombre: Spectre
+  id: 863
+  descripcion: "Arma con poco da\xF1o pero super rapida e imprecisa."

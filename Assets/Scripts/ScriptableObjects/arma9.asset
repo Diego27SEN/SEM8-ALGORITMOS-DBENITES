@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 504b27527beefd14fa249f9cf19ed04d, type: 3}
   m_Name: arma9
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  nombre: SCAR-H
-  id: 4
-  descripcion: RompeCabezas y preciso al disparar
+  nombre: Judge
+  id: 275
+  descripcion: "Escopeta rompe chalecos , tiene un poco de imprecision y lenta recarga
+    , pero lo compensa con un da\xF1o rapido y grande a corta distancia ."
